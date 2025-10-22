@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home Page</title>
+    {% load static %}
+
+    <style>
+        h1 {
+            font-size: 50px;
+            color: #3875d7;
+            font-family: "Segoe UI";
+        }
+
+        p {
+            font-family: "helvetica";
+
+        }
+
+        h2 {
+            font-family: "Segoe UI";
+            text-align: center;
+        }
+
+        img {
+            width: 250px;
+            height: 200px;
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+<h1>Welcome to Medicare,where we care! We are glad you are here!</h1>
+
+<a href="{% url 'about' %}">About</a>
+<a href="{% url 'info' %}">Info</a>
+
+<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur atque, consectetur dicta doloremque excepturi inventore ipsa nesciunt nobis nostrum obcaecati perferendis, perspiciatis praesentium quas quibusdam quisquam saepe tempore veniam vero?</span><span>Adipisci alias aliquid consectetur corporis dolor eaque earum eos error esse eveniet, fugit hic id inventore itaque labore, libero magni minima minus nam nostrum praesentium quibusdam quo sequi sint totam.</span><span>Blanditiis, consequatur cumque delectus dolor ducimus eaque earum eius et eum excepturi facilis harum incidunt inventore nihil officiis qui, quia voluptas voluptate? Adipisci aperiam deserunt facilis incidunt, obcaecati optio voluptatibus.</span></p>
+
+<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus cum cumque dolores ea ex excepturi exercitationem, illo iste magni odit omnis quae quas sit soluta ut veniam vitae voluptas voluptatem.</span><span>Accusantium aspernatur atque ea eius est hic ipsam necessitatibus nobis, obcaecati odit officia, quas quia sapiente suscipit ullam vitae voluptates. Aliquam deserunt dicta eos facilis libero mollitia quia quo sint!</span><span>Error facere placeat praesentium quaerat ratione sint vero vitae! A aliquid asperiores atque debitis deserunt, dolorem itaque modi numquam provident quasi quis ratione recusandae repellat saepe sint velit veniam voluptas.</span></p>
+
+<h2>Our Services</h2>
+<img src="{% static 'assets/portfolio-2.webp' %}" alt="">
+<img src="{% static 'assets/portfolio-1.webp' %}" alt="">
+<img src="{% static 'assets/portfolio-3.webp' %}" alt="">
+<img src="{% static 'assets/portfolio-4.webp' %}" alt="">
+<img src="{% static 'assets/portfolio-5.webp' %}" alt="">
+
+
+</body>
+</html>

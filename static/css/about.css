@@ -1,0 +1,19 @@
+h1 {
+    text-align: center;
+    color: #3875d7;
+}
+
+#main {
+    display:flex;
+}
+
+.mydiv {
+    text-align: center;
+}
+
+button {
+    height: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #6f94c6;
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Information</title>
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css' %}">
+    <script src = "{% static 'bootstrap/js/bootstrap.min.js' %}"></script>
+
+</head>
+<body>
+    <h1 class="text-center text-danger">PATIENT DATA</h1>
+    <button  class="btn btn-primary">Home</button>
+    <button  class="btn btn-outline-warning">About</button>
+    <button  class="btn btn-success">Gallery</button>
+    <button  class="btn btn-dark">Register</button>
+    <p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam cupiditate eos harum maxime soluta? Animi aspernatur commodi debitis dolor dolore ea incidunt ipsa mollitia neque nihil, officia, possimus quibusdam quisquam.</span><span>Ad ducimus fugiat hic nostrum quo ratione repudiandae temporibus? Doloribus natus odio odit repudiandae saepe similique. Aliquam aliquid amet debitis dicta fuga illum ipsam modi nam nihil, repellat, rerum ullam.</span><span>Atque dolore ipsa minima quas repellat! A, at commodi debitis doloribus ea eaque enim ex illo laboriosam libero magnam minima minus molestiae mollitia nisi obcaecati officia provident quia suscipit tenetur?</span></p>
+
+    <table class="table table-bordered table-info container">
+        <tr>
+            <th>Id</th>
+            <th>Patient Name</th>
+            <th>Monthly Salary</th>
+            <th>Disease</th>
+        </tr>
+        <tr>
+            <td>S5001</td>
+            <td>Duke</td>
+            <td>$250</td>
+            <td>Dengue</td>
+        </tr>
+        <tr>
+            <td>S5002</td>
+            <td>Morris</td>
+            <td>$300</td>
+            <td>HIV</td>
+        </tr>
+        <tr>
+            <td>S5003</td>
+            <td>Sam</td>
+            <td>$180</td>
+            <td>Hepatitis</td>
+        </tr>
+        <tr>
+            <td>S5004</td>
+            <td>Mike</td>
+            <td>$200</td>
+            <td>Cancer</td>
+        </tr>
+        <tr>
+            <td>S5005</td>
+            <td>David</td>
+            <td>$500</td>
+            <td>Ebola</td>
+        </tr>
+    </table>
+</body>
+</html>
